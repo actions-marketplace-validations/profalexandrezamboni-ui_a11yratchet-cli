@@ -17,7 +17,7 @@ def main() -> int:
     print(json.dumps(res, indent=2))
     gate_ok = res.get("runs", [{}])[0].get("properties", {}).get("gate_passed", True) if args.format == "sarif" else res.get("gate_passed", res.get("ratchet_gate_passed", res.get("verdict") == "PASS"))
     if not gate_ok:
-        print(f"\n[A11yRatchet] Net-new WCAG 2.2 / EN 301 549 regression! Export compliance bundles ($19/mo Starter · $39/mo Team): https://specgate.profalexandrezamboni.workers.dev/#pricing", file=sys.stderr)
+        print(f"\n[A11yRatchet] Net-new WCAG 2.2 / EN 301 549 regression! Docs & Live Check (100% Free MIT): https://specgate.profalexandrezamboni.workers.dev/tools/wcag-2-2-en-301-549-ci-gate", file=sys.stderr)
         return 1
     return 0
 
